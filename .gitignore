@@ -15,7 +15,7 @@ __pycache__/
 documents/
 
 # ChromaDB database
-database/chroma_db/
+# database/chroma_db/
 
 # Downloaded AI models
 models/
