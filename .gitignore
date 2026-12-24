@@ -1,0 +1,33 @@
+
+# Python virtual environments
+venv/
+venv_old/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+.env.*
+
+# Uploaded employee documents
+documents/
+
+# ChromaDB database
+database/chroma_db/
+
+# Downloaded AI models
+models/
+
+# Node.js dependencies
+node_modules/
+
+# React build files
+dist/
+build/
+
+# Editor files
+.vscode/
+.DS_Store
+Thumbs.db
